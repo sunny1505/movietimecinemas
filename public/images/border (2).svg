@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="ELEMENTS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #1968a8;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <rect class="cls-2" x="0" y="0" width="30" height="30" rx="7.65" ry="7.65" transform="translate(30 0) rotate(90)"/>
+  <path class="cls-1" d="M8.71,12.21h2.91v9.33h-2.91v-9.33ZM10.16,7.57c.93,0,1.68.75,1.68,1.68s-.75,1.68-1.68,1.68-1.68-.75-1.68-1.68.75-1.68,1.68-1.68"/>
+  <path class="cls-1" d="M13.43,12.21h2.78v1.28h.04c.39-.73,1.33-1.51,2.75-1.51,2.94,0,3.48,1.93,3.48,4.44v5.12h-2.9v-4.54c0-1.08-.02-2.47-1.51-2.47s-1.74,1.18-1.74,2.4v4.62h-2.9v-9.33Z"/>
+</svg>
